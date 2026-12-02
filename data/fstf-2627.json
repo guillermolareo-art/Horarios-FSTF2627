@@ -169,6 +169,37 @@
       "grupos": "Cadete 3"
     }
   ],
-  "proximaSemana": null,
+  "proximaSemana": {
+    "archivo": "SABANA_20261201_15B_PROVISIONAL.xlsm",
+    "actualizado": "2026-12-01",
+    "provisional": true,
+    "semanaInicio": "2026-12-07",
+    "clases": [
+      {
+        "dia": "Miércoles",
+        "inicio": "15:30",
+        "fin": "16:20",
+        "tipo": "EX. EVALCONT",
+        "aula": "55, 52",
+        "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST), G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 1, Cadete 3"
+      },
+      {
+        "dia": "Miércoles",
+        "inicio": "16:25",
+        "fin": "17:15",
+        "tipo": "EX. EVALCONT",
+        "aula": "55, 52",
+        "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST), G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 1, Cadete 3"
+      },
+      {
+        "dia": "Miércoles",
+        "inicio": "17:20",
+        "fin": "18:10",
+        "tipo": "EX. EVALCONT",
+        "aula": "55, 52",
+        "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST), G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 1, Cadete 3"
+      }
+    ]
+  },
   "provisional": false
 }
