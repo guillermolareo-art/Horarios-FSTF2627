@@ -3,10 +3,10 @@
   "id": "fstf-2627",
   "title": "Horario FSTF 26-27",
   "subtitle": "Fundamentos de Sistemas y Tecnologías de Fabricación",
-  "archivo": "SABANA_20261127_14A_FINAL.xlsm",
-  "actualizado": "2026-11-27",
-  "comprobado": "2026-11-30 20:30",
-  "semanaInicio": "2026-11-30",
+  "archivo": "SABANA_20261203_15B_FINAL.xlsm",
+  "actualizado": "2026-12-03",
+  "comprobado": "2026-12-04 08:21",
+  "semanaInicio": "2026-12-07",
   "historial": [
     {
       "semana": "1A",
@@ -85,121 +85,48 @@
       "teoria": 6,
       "seminario": 0,
       "laboratorio": 8
+    },
+    {
+      "semana": "14A",
+      "teoria": 2,
+      "seminario": 7,
+      "laboratorio": 0
     }
   ],
   "clases": [
     {
-      "dia": "Lunes",
-      "inicio": "12:10",
-      "fin": "13:00",
-      "tipo": "SEMINARIO",
-      "aula": 40,
-      "grupos": "G2 (4 CGA-ST)"
-    },
-    {
-      "dia": "Lunes",
+      "dia": "Miércoles",
       "inicio": "15:30",
       "fin": "16:20",
-      "tipo": "SEMINARIO",
-      "aula": 40,
-      "grupos": "G1 (4 CGA-ST), Cadete 1"
+      "tipo": "EX. EVALCONT",
+      "aula": "52, 55, 51",
+      "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST), G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 3"
     },
     {
-      "dia": "Martes",
-      "inicio": "09:10",
-      "fin": "10:00",
-      "tipo": "SEMINARIO",
-      "aula": 40,
-      "grupos": "IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 3"
+      "dia": "Miércoles",
+      "inicio": "15:30",
+      "fin": "16:20",
+      "tipo": "EX. EVALCONT",
+      "aula": "55, 52",
+      "grupos": "Cadete 2, Cadete 1"
     },
     {
-      "dia": "Martes",
-      "inicio": "10:20",
-      "fin": "11:10",
-      "tipo": "TEORIA",
-      "aula": 40,
-      "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST)"
+      "dia": "Miércoles",
+      "inicio": "16:25",
+      "fin": "17:15",
+      "tipo": "EX. EVALCONT",
+      "aula": "55, 52",
+      "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST), G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 1, Cadete 3"
     },
     {
-      "dia": "Martes",
-      "inicio": "11:15",
-      "fin": "12:05",
-      "tipo": "TEORIA",
-      "aula": 45,
-      "grupos": "G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 1"
-    },
-    {
-      "dia": "Martes",
-      "inicio": "12:10",
-      "fin": "13:00",
-      "tipo": "SEMINARIO",
-      "aula": 45,
-      "grupos": "G4 (4 CGA-ST)"
-    },
-    {
-      "dia": "Jueves",
-      "inicio": "09:10",
-      "fin": "10:00",
-      "tipo": "SEMINARIO",
-      "aula": 45,
-      "grupos": "G5 (4 CGA-ST)"
-    },
-    {
-      "dia": "Jueves",
-      "inicio": "10:20",
-      "fin": "11:10",
-      "tipo": "SEMINARIO",
-      "aula": 45,
-      "grupos": "G6 (4 CGA-ST)"
-    },
-    {
-      "dia": "Jueves",
-      "inicio": "12:10",
-      "fin": "13:00",
-      "tipo": "SEMINARIO",
-      "aula": 40,
-      "grupos": "G3 (4 CGA-ST)"
-    },
-    {
-      "dia": "Jueves",
-      "inicio": "12:10",
-      "fin": "13:00",
-      "tipo": "SEMINARIO",
-      "aula": 45,
-      "grupos": "Cadete 3"
+      "dia": "Miércoles",
+      "inicio": "17:20",
+      "fin": "18:10",
+      "tipo": "EX. EVALCONT",
+      "aula": "55, 52",
+      "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST), G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 1, Cadete 3"
     }
   ],
-  "proximaSemana": {
-    "archivo": "SABANA_20261201_15B_PROVISIONAL.xlsm",
-    "actualizado": "2026-12-01",
-    "provisional": true,
-    "semanaInicio": "2026-12-07",
-    "clases": [
-      {
-        "dia": "Miércoles",
-        "inicio": "15:30",
-        "fin": "16:20",
-        "tipo": "EX. EVALCONT",
-        "aula": "55, 52",
-        "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST), G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 1, Cadete 3"
-      },
-      {
-        "dia": "Miércoles",
-        "inicio": "16:25",
-        "fin": "17:15",
-        "tipo": "EX. EVALCONT",
-        "aula": "55, 52",
-        "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST), G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 1, Cadete 3"
-      },
-      {
-        "dia": "Miércoles",
-        "inicio": "17:20",
-        "fin": "18:10",
-        "tipo": "EX. EVALCONT",
-        "aula": "55, 52",
-        "grupos": "G1 (4 CGA-ST), G2 (4 CGA-ST), G3 (4 CGA-ST), G4 (4 CGA-ST), G5 (4 CGA-ST), G6 (4 CGA-ST), IM1 (4 CIM-ST), IM2 (4 CIM-ST), Cadete 2, Cadete 1, Cadete 3"
-      }
-    ]
-  },
+  "proximaSemana": null,
   "provisional": false
 }
